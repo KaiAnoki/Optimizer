@@ -1,17 +1,23 @@
 [
   {
-    "text": "ARES Optimizer is a decision layer that classifies requests, plans retrieval, reranks context, and routes tasks to the best execution path.",
+    "text": "ARES Optimizer uses deterministic rules to classify requests, plan retrieval, rank local context, and select an execution route.",
     "source": "public_knowledge",
-    "metadata": {"public_weight": 0.2}
+    "metadata": {
+      "public_weight": 0.2
+    }
   },
   {
-    "text": "The public repository demonstrates orchestration architecture while intentionally abstracting proprietary scoring and learning internals.",
+    "text": "The retriever ranks local JSON context by query-token overlap plus a configured weight, then keeps the top results.",
     "source": "public_knowledge",
-    "metadata": {"public_weight": 0.15}
+    "metadata": {
+      "public_weight": 0.15
+    }
   },
   {
-    "text": "A.R.E.S compatibility includes local-first operation and support for OpenAI-style backend adapters in private deployments.",
+    "text": "The model router selects a named route such as coding_model or reasoning_model. The responder formats a decision summary without calling a language model.",
     "source": "public_knowledge",
-    "metadata": {"public_weight": 0.15}
+    "metadata": {
+      "public_weight": 0.15
+    }
   }
 ]
